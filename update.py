@@ -6,7 +6,7 @@ from os import path as opath, getenv
 load_dotenv("config.env", override=True)
 
 UPSTREAM_REPO = getenv("UPSTREAM_REPO", "https://github.com/Tommyxtg/FileStoreBot-V1")
-UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "main")
+UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "master")
 
 if UPSTREAM_REPO is not None:
     if opath.exists(".git"):
