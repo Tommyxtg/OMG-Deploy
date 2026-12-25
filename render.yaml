@@ -16,7 +16,7 @@ services:
         sync: false
       - key: BOT_TOKEN
         sync: false
-      - key: UPSTREAM_BRANCH
-        sync: false
       - key: UPSTREAM_REPO
+        sync: false
+      - key: UPSTREAM_BRANCH
         sync: false
