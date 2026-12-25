@@ -1,0 +1,22 @@
+services:
+  - type: web
+    runtime: python
+    name: omg-deploy
+    repo: https://github.com/Tommyxtg/OMG-Deploy
+    branch: main
+    region: frankfurt
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: bash start.sh
+    autoDeploy: false
+    envVars:
+      - key: API_ID
+        sync: false
+      - key: API_HASH
+        sync: false
+      - key: BOT_TOKEN
+        sync: false
+      - key: UPSTREAM_BRANCH
+        sync: false
+      - key: UPSTREAM_REPO
+        sync: false
