@@ -1,0 +1,4 @@
+aiohttp
+wzgram
+pytz
+python-dotenv
